@@ -1,0 +1,7 @@
+customer_name,service_id,service_name,area,avg_price_pkr,urgent_price_pkr,cancel_fee_pkr,providers_found
+ayesha,S002,Electrician,DHA,1900,2090,285,46
+ayesha,S003,Plumber,DHA,1750,1925,262,46
+ayesha,S002,Electrician,DHA,1900,2090,285,46
+WAREESHA,S003,Plumber,DHA,1750,1925,262,46
+3,S003,Plumber,DHA,1750,1925,262,46
+Javeriya,S004,Deep Cleaning,DHA,6000,6600,900,46
